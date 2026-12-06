@@ -1,0 +1,24 @@
+Item,Category,Part,Specification,Qty,Unit Price (USD),Total (USD),Link,Status,Notes
+1,Electronics,Raspberry Pi 5,"8 GB RAM, Bundle 10",1,309.70,309.70,https://www.aliexpress.com/item/1005006797816560.html,buying,Check what the bundle includes
+2,Electronics,Freenove tower cooler,"Desktop-level cooler, 2 PWM ARGB fans",1,23.65,23.65,https://www.aliexpress.com/item/1005012447911120.html,buying,2-fan option
+3,Electronics,Geekworm X1005 NVMe shield,"NVMe (2230/2242/2260/2280) board for Pi 5, includes PCIe FFC cable and M2.5 pillars",1,30.47,30.47,https://www.aliexpress.com/item/1005007219880480.html,buying,Holds the SSD
+4,Electronics,NVMe SSD,"GUDGA NVMe PCIe 3.0, M.2 2280, 512 GB",1,92.76,92.76,https://www.aliexpress.com/item/1005009338822595.html,buying,
+5,Electronics,microSD card,"64 GB, A2",1,7.00,7.00,https://www.aliexpress.com/w/wholesale-micro-sd-64gb.html,buying,"Search page - pick a branded card (Samsung EVO / SanDisk), or set price 0 if included in the Pi bundle"
+6,Electronics,GPIO extension board,"40-pin right-angle header, for Pi 5",1,8.15,8.15,https://www.aliexpress.com/item/1005010201555062.html,buying,Side GPIO port
+7,Electronics,OLED display,"0.96 inch, I2C, SSD1306, 128x64, 4-pin",1,4.08,4.08,https://www.aliexpress.com/item/1005012359565997.html,buying,Mounted under the lid
+8,Electronics,Amplifier board,"MAX98357A, I2S, 3 W",1,1.93,1.93,https://www.aliexpress.com/item/1005005383121121.html,buying,Mono (SD pin unconnected)
+9,Electronics,Speaker,"2030 box speaker, 4 ohm, 3 W, PH2.0 lead",1,0.73,0.73,https://www.aliexpress.com/item/1005006476929184.html,buying,Select the 2030 4 ohm 3 W option
+10,Electronics,Power supply,USB-C PD power bank,1,0.00,0.00,,already own,
+11,Case,Chassis 3D print,"MJF PA12 nylon, black, includes power-button plunger (JLC3DP)",1,29.91,29.91,https://jlc3dp.com/3d-printing-quote,buying,Floor + front + back wall
+12,Case,Side panels and lid,"3 mm smoked cast acrylic, laser cut (2 side panels + lid)",1,20.00,20.00,,local store,
+13,Hardware,Screw / nut / standoff kit,"M2, M2.5 and M3 assortment: M2.5 x 7 mm M-F standoffs, M3 x 8 screws, M2 x 8 screws, M2 nuts, nylon washers",1,8.00,8.00,https://www.aliexpress.com/item/32645948444.html,buying,200 pcs M2/M2.5/M3 standoff + screw + nut kit - check it has M2.5 x 7 mm male-female
+14,Hardware,Brass heat-set inserts,"M2.5 (hole 3.6 mm) and M3 (hole 4.0 mm), at least 4 of each",1,4.00,4.00,https://www.aliexpress.com/item/1005003582355741.html,buying,Choose M2.5 and M3 sizes
+15,Wiring,Silicone wire,"26 AWG, assorted colours",1,2.00,2.00,https://www.aliexpress.com/item/1005005450546335.html,buying,5-colour mix kit - choose 26 AWG
+16,Wiring,JST-XH connector kit,"2.54 mm, includes 4-pin and 5-pin plugs + sockets",1,3.00,3.00,https://www.aliexpress.com/item/32954418743.html,buying,Choose 4-pin and 5-pin with 20 cm wire
+17,Wiring,Heat-shrink tubing,Assorted sizes,1,1.00,1.00,https://www.aliexpress.com/item/1005007537195917.html,buying,
+18,Extras,Rubber feet,"Stick-on, about 10 mm",4,0.375,1.50,https://www.aliexpress.com/item/1005011827194063.html,buying,Choose black
+19,Extras,Double-sided foam tape,Thin,1,1.50,1.50,https://www.aliexpress.com/item/32617279478.html,buying,1 mm thick black foam tape
+20,Shipping,Shipping - AliExpress,GPIO board $2.24 + speaker $3.54,1,5.78,5.78,,shipping,
+21,Shipping,Shipping - JLC3DP,Chassis print shipping,1,10.58,10.58,,shipping,
+,,,,,,,,,
+,,,,,Total including shipping,565.74,,,
