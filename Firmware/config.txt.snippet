@@ -1,0 +1,18 @@
+# --- PiCube settings: add to the end of /boot/firmware/config.txt ---
+
+# Speaker amplifier (MAX98357A on I2S)
+dtoverlay=max98357a
+
+# I2C for the OLED screen
+dtparam=i2c_arm=on
+
+# NVMe SSD: enable the PCIe connector (Gen 2 is the safe default;
+# change to gen=3 for more speed once the SSD runs reliably)
+dtparam=pciex1
+dtparam=pciex1_gen=2
+
+# Cooler fan: start earlier and ramp up (temperatures in millidegrees C)
+dtparam=fan_temp0=40000
+dtparam=fan_temp1=50000
+dtparam=fan_temp2=60000
+dtparam=fan_temp3=70000
