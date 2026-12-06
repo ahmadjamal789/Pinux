@@ -329,8 +329,8 @@ sudo i2cdetect -y 1
 speaker-test -c 2 -t wav
 ```
 
-![Software](images/software.png)
-<!-- Optional: a photo of the OLED showing system info -->
+<img width="1315" height="728" alt="image" src="https://github.com/user-attachments/assets/7a909708-c2f3-4787-b866-4f45e321ff17" />
+
 
 ---
 
