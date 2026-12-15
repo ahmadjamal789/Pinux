@@ -363,3 +363,7 @@ speaker-test -c 2 -t wav
 ## Journal
 
 See [JOURNAL.md](JOURNAL.md) for the full build log.
+
+
+AI Disclosure:
+During this project, I used AI to assist in writing the firmware.
