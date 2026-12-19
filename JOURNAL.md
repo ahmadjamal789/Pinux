@@ -3,7 +3,7 @@ title: "Pinux"
 github: "https://github.com/ahmadjamal789/Pinux"
 description: "A Raspberry pi 5 Mini pc"
 created_at: "2026-11-30"
-total_time: "33h"
+total_time: "35h 30m"
 ---
 
 # December 3, 2026: Planning
@@ -159,3 +159,17 @@ I don't have a 3D printer so I have to get to from any 3D printing service platf
 I checked on JLC3DP and I guess thats where I am going to get it from...
 
 **Total time spent: 7h**
+
+# December 19, 2026: Making changes
+<!-- fabricate:entry 6924 -->
+
+So, my project was sent for some changes. I managed to complete them and add the schematics for the design. 
+
+I will have to Use Print Legion for the 3D printing as it is more cheaper than JLC3DP. So I sent my design and waiting for replies.
+
+and I also added a cad folder that has the 3D design in .STL format. So it can be viewed from the repo.
+
+![](https://fabricate.hackclub-assets.com/b668d37d3c7c2b5155c428c41eb21c7a45ffb110c984c18520390b7b9af11d76/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/1d4702224b26072e48cd97417607a8c0bd93e1e252f1c1366ab312ee5793e93a/image-png/image.png)
+
+**Total time spent: 2h 30m**
