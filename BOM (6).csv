@@ -1,0 +1,22 @@
+Item,Category,Part,Specification,Qty,Unit Price (USD),Total (USD),Link,Status,Notes
+1,Electronics,Raspberry Pi 5,"8 GB RAM, Bundle 10",1,309.70,309.70,https://www.aliexpress.com/item/1005006797816560.html,buying,
+2,Electronics,Freenove tower cooler,"Desktop-level cooler, PWM ARGB fans",1,21.70,21.70,https://www.aliexpress.com/item/1005012447911120.html,buying,
+3,Electronics,Geekworm X1005 NVMe board,"NVMe board for Pi 5, includes PCIe cable and M2.5 screws/pillars",1,30.47,30.47,https://www.aliexpress.com/item/1005007219880480.html,buying,
+4,Electronics,NVMe SSD,"GUDGA NVMe PCIe 3.0, M.2 2280, 512 GB",1,73.55,73.55,https://www.aliexpress.com/item/1005009338822595.html,buying,
+5,Electronics,microSD card,"Raspberry Pi SD card, 64 GB, A2",1,52.43,52.43,https://www.aliexpress.com/item/1005008679630793.html,buying,
+6,Electronics,GPIO extension board,"40-pin right-angle header, for Pi 5",1,7.91,7.91,https://www.aliexpress.com/item/1005010201555062.html,buying,Side GPIO port
+7,Electronics,OLED display,"0.96 inch, I2C, SSD1306, 4-pin",1,4.05,4.05,https://www.aliexpress.com/item/1005012359565997.html,buying,Under the lid
+8,Electronics,Amplifier board,"MAX98357A, I2S, 3 W",1,1.93,1.93,https://www.aliexpress.com/item/1005005383121121.html,buying,Mono
+9,Electronics,Speaker,"Box speaker, 4 ohm, 3 W, PH2.0",1,0.73,0.73,https://www.aliexpress.com/item/1005006476929184.html,buying,Select the 2030 size so it fits the case
+10,Case,Chassis 3D print,"PETG, black, FDM (includes power-button plunger)",1,0.00,0.00,,Hack Club Printing Legion,
+11,Case,Acrylic sheet,"3 mm tinted acrylic, 100 x 100 mm (1 per panel + lid)",3,2.58,7.74,https://www.aliexpress.com/i/3256805699018767.html,buying,2 side panels + lid
+12,Case,Laser cutting,Cut 2 side panels + lid from the acrylic sheets,1,10.00,10.00,,local store,Estimate
+13,Hardware,Standoff + screw + nut kit,"120 pcs M3 brass male-female standoffs, M3 screws and nuts",1,16.01,16.01,https://www.aliexpress.com/item/1005009575616406.html,buying,Lid screws
+14,Hardware,Brass heat-set inserts,"330 pcs kit, M2 / M2.5 / M3 / M4",1,11.10,11.10,https://www.aliexpress.com/item/1005006472962973.html,buying,Floor posts + lid bosses
+15,Wiring,JST-XH connector kit,"2.54 mm, 2-6 pin housings with pre-crimped silicone wire",1,17.72,17.72,https://www.aliexpress.com/item/1005009117168003.html,buying,OLED and amp plugs + wires
+16,Extras,Rubber feet,"Black self-adhesive, 12.7 x 3.6 mm (pack)",1,0.98,0.98,https://www.aliexpress.com/item/1005006618909639.html,buying,
+17,Extras,Foam tape,"EVA foam tape, 10 mm x 1 mm x 5 m",1,1.22,1.22,https://www.aliexpress.com/item/1005008712640333.html,buying,Amp under the lid
+18,Shipping,Shipping - AliExpress,GPIO board 2.24 + speaker 3.54 + acrylic 14.34 + rubber feet 3.22 + microSD 3.28,1,26.62,26.62,,shipping,From the cart
+19,Discount,AliExpress discount,Cart discount,1,-2.26,-2.26,,discount,From the cart
+,,,,,,,,,
+,,,,,Total including shipping,591.60,,,
