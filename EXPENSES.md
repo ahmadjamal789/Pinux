@@ -15,14 +15,14 @@ Screenshots of my carts, showing every part in the [BOM](BOM.csv) with prices an
 | **Project total** | | **≈ 591.60** |
 
 ## AliExpress cart
+<img width="859" height="625" alt="Screenshot from 2026-12-19 20-03-25" src="https://github.com/user-attachments/assets/6e5b3134-a64f-4e12-b3f6-340665b0c5f2" />
 
-![AliExpress cart 1](cart_screenshots/aliexpress_1.png)
+<img width="862" height="620" alt="Screenshot from 2026-12-19 20-03-47" src="https://github.com/user-attachments/assets/359b61a5-81e6-49c9-9dbd-a989c43c57a9" />
 
-![AliExpress cart 2](cart_screenshots/aliexpress_2.png)
+<img width="861" height="355" alt="Screenshot from 2026-12-19 20-04-12" src="https://github.com/user-attachments/assets/efd31c30-3e0d-45ee-922b-6242ce1771af" />
 
-![AliExpress cart 3](cart_screenshots/aliexpress_3.png)
 
-![AliExpress cart 4](cart_screenshots/aliexpress_4.png)
+
 
 ## Parts in the cart
 
