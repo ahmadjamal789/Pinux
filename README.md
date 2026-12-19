@@ -52,9 +52,8 @@ PiCube is a compact desktop computer in a custom case I designed in Onshape. A b
 
 ## Gallery
 
-| Closed, 3D view | Inside, panels and lid off |
-|---|---|
-| ![3D view](images/case/view_3d.png) |<img width="1366" height="728" alt="Screenshot from 2026-12-04 04-01-14" src="https://github.com/user-attachments/assets/0cf7cc70-9a10-4bb0-aaf3-e0c7eeba503b" />
+ Inside, panels and lid off |
+|<img width="1366" height="728" alt="Screenshot from 2026-12-04 04-01-14" src="https://github.com/user-attachments/assets/0cf7cc70-9a10-4bb0-aaf3-e0c7eeba503b" />
  |
 
 | Front | Back |
@@ -172,10 +171,13 @@ Rectangular box speaker, 20 × 30 mm. Sits in a printed pocket on the inside of 
 | Right | 40-pin GPIO port |
 | Top | OLED screen |
 
+
 ---
 
-## Dimensions
+## Schematics 
+<img width="1365" height="699" alt="image" src="https://github.com/user-attachments/assets/84c70c2a-d6f0-496d-820e-3ae3f99672be" />
 
+## Dimensions
 All sizes in **mm**. Measured from the **outside bottom-front-left corner**. The **HDMI side** is on your **right** when you face the front.
 
 ### Overall
